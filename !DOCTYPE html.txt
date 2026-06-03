@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="UTF-8">
+<title>Syndicat Résidence du Parc</title>
+</head>
+
+<body>
+
+<h1>Syndicat Résidence du Parc</h1>
+<p>Bienvenue sur le site du syndicat.</p>
+
+<h2>Documents</h2>
+<ul>
+<li>Règlements</li>
+<li>Budget</li>
+<li>Procès-verbaux</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Email: syndicat@email.com</p>
+
+</body>
+</html>
+``
